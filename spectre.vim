@@ -8,10 +8,10 @@ syntax region spectreString start=/"/ skip=/\\./ end=/"/
 syntax match spectreNumber /\v\<\d+\>/
 syntax match spectreNumber /\v\<\d+\.\d+\>/
 
-syntax keyword spectreKeyword self assert test guarded extern enum fn val type return if elif else for in match when or link guard invariant defer
+syntax keyword spectreKeyword self assert test guarded extern enum fn val type return if elif else for in match when or link guard invariant is defer
 syntax keyword spectreKeyword union some none ok err use pub mut pre post trust ref as break continue
 
-syntax keyword spectreType u8 i8 i16 u16 i32 u32 i64 usize bool void char
+syntax keyword spectreType u8 i8 i16 u16 i32 u32 f32 f64 i64 u64 usize bool void char
 syntax match spectrePascalType /\v\<[A-Z][a-z0-9]*([A-Z][a-z0-9]*)*\>/
 syntax match spectreBuiltin /@\w\+/
 syntax match spectreFunction /\v\<fn\s+\zs[a-zA-Z_][a-zA-Z0-9_]*/
